@@ -1,0 +1,9 @@
+Nama Lengkap = Johan Suryo Prayogo
+Usia = 42
+Jurusan =Teknik Informatika
+Bahasa Pemrograman = C++, Java, PHP, Javascript
+
+Resolusi : 
+- Ingin melanjutkan S3 dengan beasiswa
+- Menguasai Bahasa Pemrograman Rust
+- Ingin punya usaha di bidang Teknologi (SaaS)
